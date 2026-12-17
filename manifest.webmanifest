@@ -1,0 +1,3 @@
+{"name":"أكاديمية الميديا باينج","short_name":"Media Buyer","lang":"ar","dir":"rtl","start_url":"./","scope":"./","display":"standalone",
+"background_color":"#f4f5f1","theme_color":"#163628","description":"من الصفر لـ Junior Media Buyer في 60 يوم",
+"icons":[{"src":"icons/icon-192.png","sizes":"192x192","type":"image/png"},{"src":"icons/icon-512.png","sizes":"512x512","type":"image/png"},{"src":"icons/maskable-512.png","sizes":"512x512","type":"image/png","purpose":"maskable"}]}
